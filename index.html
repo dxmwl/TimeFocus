@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>时分专注 — 番茄钟与待办清单</title>
+  <meta name="description" content="时分专注把番茄钟、待办、习惯打卡和目标进度放在一起。无需账号，离线可用。仅支持 iPhone。">
+  <link rel="icon" href="favicon.ico?v=1" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=1">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=1">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      var query = new URLSearchParams(location.search).get("lang");
+      var saved = null;
+      try { saved = localStorage.getItem("timefocus-lang"); } catch (err) {}
+      var lang = (query === "en" || query === "zh") ? query : (saved === "en" || saved === "zh") ? saved : ((navigator.language || "").toLowerCase().indexOf("en") === 0 ? "en" : "zh");
+      document.documentElement.lang = lang === "en" ? "en" : "zh-Hans";
+      document.documentElement.setAttribute("data-lang", lang);
+    })();
+  </script>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="assets/app-icon.png" alt="">
+      <span data-i18n="brand">时分专注</span>
+    </a>
+    <div class="nav-links">
+      <a href="#features" data-i18n="navFeatures">功能</a>
+      <a class="keep" href="#download" data-i18n="navDownload">下载</a>
+      <a class="keep" href="privacy.html" data-keep-lang data-i18n="navPrivacy">隐私与支持</a>
+      <button class="lang-toggle keep" id="lang-toggle" type="button">EN</button>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="app-badge">
+      <img src="assets/app-icon.png" alt="时分专注图标" data-i18n-alt="iconAlt">
+    </div>
+    <h1 data-i18n="brand">时分专注</h1>
+    <p class="tagline" data-i18n="tagline">把待办和专注，放进同一个清单</p>
+    <p class="sub" data-i18n="heroSub">番茄钟、习惯打卡、目标进度和本地统计。无需账号，打开就能用。</p>
+    <div class="cta-row" id="download">
+      <a class="cta" href="https://apps.apple.com/cn/app/id6841061405" data-i18n="ctaIos">App Store 下载</a>
+      <a class="cta-ghost" href="#features" data-i18n="ctaFeatures">看看怎么用</a>
+    </div>
+    <span class="cta-note" data-i18n="shotNote">以下画面来自应用截图，界面以实际版本为准。</span>
+    <div class="hero-shots" aria-hidden="true">
+      <div class="phone"><img src="assets/shots/todo.jpg" alt="" data-shot="todo"></div>
+      <div class="phone"><img src="assets/shots/pomodoro.jpg" alt="" data-shot="pomodoro"></div>
+      <div class="phone"><img src="assets/shots/stats.jpg" alt="" data-shot="stats"></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="feature" id="todo">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="todoKicker">01 · 待办</p>
+        <h2 data-i18n="todoTitle">一个列表，管好所有待办。</h2>
+        <p class="lede" data-i18n="todoLede">习惯、目标、正计时和倒计时都放在同一页。今日专注一目了然，点一下就能开始。</p>
+        <div class="media-row">
+          <div class="shot">
+            <div class="phone"><img src="assets/shots/todo.jpg" alt="待办首页：今日专注总览和待办列表" data-shot="todo" data-i18n-alt="todoAlt"></div>
+            <p class="cap" data-i18n="todoCap">待办页：今日专注、筛选和一键开始</p>
+          </div>
+          <div class="steps">
+            <h3 data-i18n="todoStepsTitle">打开就能开始</h3>
+            <ol>
+              <li data-i18n="todoStep1">进入「待办」，查看今日专注和待办列表；</li>
+              <li data-i18n="todoStep2">按番茄钟、习惯、目标筛选，或搜索标题；</li>
+              <li data-i18n="todoStep3">点右侧按钮开始专注，或点「快速专注」。</li>
+            </ol>
+            <div class="fact-chips">
+              <span data-i18n="todoChip1">四种待办</span>
+              <span data-i18n="todoChip2">搜索筛选</span>
+              <span data-i18n="todoChip3">拖拽排序</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature alt flip" id="pomodoro">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="pomoKicker">02 · 专注计时</p>
+        <h2 data-i18n="pomoTitle">沉浸专注，进入心流。</h2>
+        <p class="lede" data-i18n="pomoLede">番茄钟支持专注、短休息和长休息自动轮转。计时页有 8 种时钟样式，正计时和倒计时也能切换。</p>
+        <div class="media-row">
+          <div class="shot">
+            <div class="phone"><img src="assets/shots/pomodoro.jpg" alt="专注计时页：沙漏时钟和开始专注按钮" data-shot="pomodoro" data-i18n-alt="pomoAlt"></div>
+            <p class="cap" data-i18n="pomoCap">计时页：选择时钟样式，开始这一轮专注</p>
+          </div>
+          <div class="steps">
+            <h3 data-i18n="pomoStepsTitle">选一个样式再开始</h3>
+            <ol>
+              <li data-i18n="pomoStep1">从待办进入计时页，或点「快速专注」；</li>
+              <li data-i18n="pomoStep2">切换翻页、沙漏、波浪等时钟样式；</li>
+              <li data-i18n="pomoStep3">点「开始专注」，结束后会记下这一次时长。</li>
+            </ol>
+            <div class="fact-chips">
+              <span data-i18n="pomoChip1">8 款时钟</span>
+              <span data-i18n="pomoChip2">自动轮转</span>
+              <span data-i18n="pomoChip3">中断可恢复</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="collection">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="colKicker">03 · 待办集</p>
+        <h2 data-i18n="colTitle">分类归档，一切井井有条。</h2>
+        <p class="lede" data-i18n="colLede">按工作、习惯和目标把待办放进不同集合。颜色和图标用来区分，列表更清楚。</p>
+        <div class="media-row">
+          <div class="shot">
+            <div class="phone"><img src="assets/shots/collection.jpg" alt="待办集列表：工作、习惯和目标分组" data-shot="collection" data-i18n-alt="colAlt"></div>
+            <p class="cap" data-i18n="colCap">待办集：按主题分组，点进去继续管理</p>
+          </div>
+          <div class="steps">
+            <h3 data-i18n="colStepsTitle">先分组，再专注</h3>
+            <ol>
+              <li data-i18n="colStep1">打开「待办集」，查看已有分组；</li>
+              <li data-i18n="colStep2">新建集合，选颜色和图标；</li>
+              <li data-i18n="colStep3">把相关待办放进同一组，需要时再调整顺序。</li>
+            </ol>
+            <div class="fact-chips">
+              <span data-i18n="colChip1">彩色分组</span>
+              <span data-i18n="colChip2">图标区分</span>
+              <span data-i18n="colChip3">随时调整</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature alt flip" id="stats">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="statsKicker">04 · 数据统计</p>
+        <h2 data-i18n="statsTitle">看见每一步专注和进步。</h2>
+        <p class="lede" data-i18n="statsLede">累计时长、今日状态、连续天数和近 7 天趋势都在统计页。需要时还能生成分享海报。</p>
+        <div class="media-row">
+          <div class="shot">
+            <div class="phone"><img src="assets/shots/stats.jpg" alt="数据统计页：累计专注和近 7 天趋势" data-shot="stats" data-i18n-alt="statsAlt"></div>
+            <p class="cap" data-i18n="statsCap">统计页：今日状态、连续天数和近 7 天趋势</p>
+          </div>
+          <div class="steps">
+            <h3 data-i18n="statsStepsTitle">做完再回头看</h3>
+            <ol>
+              <li data-i18n="statsStep1">打开「数据统计」，查看累计专注和完成次数；</li>
+              <li data-i18n="statsStep2">对照今日状态、连续天数和近 7 天趋势；</li>
+              <li data-i18n="statsStep3">需要分享时，生成海报并保存到相册。</li>
+            </ol>
+            <div class="fact-chips">
+              <span data-i18n="statsChip1">每日每周</span>
+              <span data-i18n="statsChip2">连续打卡</span>
+              <span data-i18n="statsChip3">分享海报</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature" id="timeline">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="timeKicker">05 · 时间轴</p>
+        <h2 data-i18n="timeTitle">每天的专注，都有迹可循。</h2>
+        <p class="lede" data-i18n="timeLede">按日期回看每一次专注和打卡。日历周视图能帮你快速找到那一天。</p>
+        <div class="media-row">
+          <div class="shot">
+            <div class="phone"><img src="assets/shots/timeline.jpg" alt="历史时间轴：按日期查看专注和完成记录" data-shot="timeline" data-i18n-alt="timeAlt"></div>
+            <p class="cap" data-i18n="timeCap">时间轴：选一天，回看专注与完成记录</p>
+          </div>
+          <div class="steps">
+            <h3 data-i18n="timeStepsTitle">按天回看记录</h3>
+            <ol>
+              <li data-i18n="timeStep1">在待办页点日历图标，进入历史时间轴；</li>
+              <li data-i18n="timeStep2">左右切换周，再点选要看的日期；</li>
+              <li data-i18n="timeStep3">查看当天专注时长、完成记录和备注。</li>
+            </ol>
+            <div class="fact-chips">
+              <span data-i18n="timeChip1">日历周视图</span>
+              <span data-i18n="timeChip2">专注记录</span>
+              <span data-i18n="timeChip3">打卡备注</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature alt flip" id="detail">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="detailKicker">06 · 待办详情</p>
+        <h2 data-i18n="detailTitle">每个目标，都清晰可追踪。</h2>
+        <p class="lede" data-i18n="detailLede">打开一条待办，能看到今日和累计的专注次数与时长。习惯可打卡，目标可看进度，然后继续开始专注。</p>
+        <div class="media-row">
+          <div class="shot">
+            <div class="phone"><img src="assets/shots/detail.jpg" alt="待办详情：今日和累计专注统计" data-shot="detail" data-i18n-alt="detailAlt"></div>
+            <p class="cap" data-i18n="detailCap">待办详情：进度、统计，以及开始专注</p>
+          </div>
+          <div class="steps">
+            <h3 data-i18n="detailStepsTitle">从一条待办看进度</h3>
+            <ol>
+              <li data-i18n="detailStep1">在列表中点开一条待办；</li>
+              <li data-i18n="detailStep2">查看今日和累计专注，以及习惯或目标进度；</li>
+              <li data-i18n="detailStep3">打卡、标记完成，或直接开始下一轮专注。</li>
+            </ol>
+            <div class="fact-chips">
+              <span data-i18n="detailChip1">进度可见</span>
+              <span data-i18n="detailChip2">习惯打卡</span>
+              <span data-i18n="detailChip3">目标追踪</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="tools" id="features">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="moreKicker">07 · 更多能力</p>
+        <h2 data-i18n="moreTitle">日常要用的，尽量放在一起。</h2>
+        <p class="lede" data-i18n="moreLede">除了上面这些，还有桌面小组件、本地提醒、数据备份和深色模式。具体以应用内界面为准。</p>
+        <div class="tool-grid">
+          <article class="tool-card reveal reveal-delay-1">
+            <h3 data-i18n="widgetTitle">桌面小组件</h3>
+            <p data-i18n="widgetDesc">在主屏幕查看今日专注和待办，不用先打开应用。</p>
+          </article>
+          <article class="tool-card reveal reveal-delay-2">
+            <h3 data-i18n="noticeTitle">本地提醒</h3>
+            <p data-i18n="noticeDesc">倒计时结束和目标到期可在本机提醒，开关可在设置里关闭。</p>
+          </article>
+          <article class="tool-card reveal reveal-delay-3">
+            <h3 data-i18n="backupTitle">导入导出</h3>
+            <p data-i18n="backupDesc">换机前导出 JSON 备份，新设备再导入。也可一键清除全部数据。</p>
+          </article>
+          <article class="tool-card reveal reveal-delay-1">
+            <h3 data-i18n="themeTitle">深色与语言</h3>
+            <p data-i18n="themeDesc">主题可跟随系统、浅色或深色，界面支持中文和 English。</p>
+          </article>
+          <article class="tool-card reveal reveal-delay-2">
+            <h3 data-i18n="soundTitle">提示音与常亮</h3>
+            <p data-i18n="soundDesc">专注结束可播放提示音或震动，计时过程中也可保持屏幕常亮。</p>
+          </article>
+          <article class="tool-card reveal reveal-delay-3">
+            <h3 data-i18n="bgTitle">计时背景</h3>
+            <p data-i18n="bgDesc">计时页可选用本地渐变背景，让这一轮专注更沉浸。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="platforms" id="audience">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="whoKicker">08 · 适合谁用</p>
+        <h2 data-i18n="whoTitle">学习、工作和日常打卡，都能用。</h2>
+        <p class="lede" data-i18n="whoLede">目前仅支持 iPhone，系统需 iOS 15.0 及以上。打开就能开始，不必先注册。</p>
+        <div class="platform-grid">
+          <article class="platform-card">
+            <h3 data-i18n="studyTitle">学生备考</h3>
+            <p data-i18n="studyDesc">用番茄钟切分自习时间，再用习惯和目标盯住每天的进度。</p>
+          </article>
+          <article class="platform-card">
+            <h3 data-i18n="workTitle">深度工作</h3>
+            <p data-i18n="workDesc">把要做的事放进清单，开始一轮专注，结束后留下可回看的记录。</p>
+          </article>
+          <article class="platform-card">
+            <h3 data-i18n="habitTitle">日常自律</h3>
+            <p data-i18n="habitDesc">阅读、运动、背单词都可以按周期打卡，连续天数会记在统计里。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy-band" id="privacy">
+      <div class="wrap reveal">
+        <p class="kicker" data-i18n="privacyKicker">使用前可以先看这些</p>
+        <h2 data-i18n="privacyTitle">待办和专注记录，留在你的手机里。</h2>
+        <p class="lede" data-i18n="privacyLede">无需账号，核心功能可离线使用。相册写入和通知只在对应功能里申请。</p>
+        <div class="pillars">
+          <div class="pillar">
+            <h3 data-i18n="localTitle">本机保存</h3>
+            <p data-i18n="localDesc">待办、专注记录和偏好设置保存在本机。换机前请先导出备份。</p>
+          </div>
+          <div class="pillar">
+            <h3 data-i18n="permissionTitle">按需授权</h3>
+            <p data-i18n="permissionDesc">保存海报时才会请求写入相册；开启提醒后才会请求通知权限。</p>
+          </div>
+          <div class="pillar">
+            <h3 data-i18n="freeTitle">免费、无广告</h3>
+            <p data-i18n="freeDesc">应用内无广告。同意隐私政策后，友盟会做匿名的启动与页面访问统计。</p>
+          </div>
+        </div>
+        <a class="more" href="privacy.html" data-keep-lang data-i18n="privacyMore">查看隐私说明与联系方式 →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-links">
+        <a href="privacy.html" data-keep-lang data-i18n="footPrivacy">隐私与支持</a>
+        <a href="privacy.html#policy" data-keep-lang data-i18n="footPolicy">隐私政策</a>
+        <a href="terms.html" data-keep-lang data-i18n="footTerms">用户协议</a>
+        <a href="https://apps.apple.com/cn/app/id6841061405" data-i18n="footStore">App Store</a>
+        <a href="mailto:3214341986@qq.com" data-i18n="footEmail">联系邮箱</a>
+      </div>
+      <p class="license" data-i18n="footWechat">客服微信：dxmcpjl。工作日一般会在 1–2 个工作日内回复。</p>
+      <p class="license">Copyright © 2026　常利兵</p>
+      <p class="license" data-i18n="footNote">时分专注是一款离线效率工具。页面截图来自应用素材，实际功能以安装版本为准。</p>
+    </div>
+  </footer>
+
+  <script src="assets/i18n.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
