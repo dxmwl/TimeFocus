@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>用户协议 — 时分专注</title>
+  <meta name="description" content="时分专注用户协议。">
+  <link rel="icon" href="favicon.ico?v=1" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=1">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=1">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      var query = new URLSearchParams(location.search).get("lang");
+      var saved = null;
+      try { saved = localStorage.getItem("timefocus-lang"); } catch (err) {}
+      var lang = (query === "en" || query === "zh") ? query : (saved === "en" || saved === "zh") ? saved : ((navigator.language || "").toLowerCase().indexOf("en") === 0 ? "en" : "zh");
+      document.documentElement.lang = lang === "en" ? "en" : "zh-Hans";
+      document.documentElement.setAttribute("data-lang", lang);
+    })();
+  </script>
+</head>
+<body data-page="terms">
+  <nav class="nav">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="assets/app-icon.png" alt="">
+      <span data-i18n="brand">时分专注</span>
+    </a>
+    <div class="nav-links">
+      <a class="keep" href="./" data-keep-lang data-i18n="navHome">返回首页</a>
+      <button class="lang-toggle keep" id="lang-toggle" type="button">EN</button>
+    </div>
+  </nav>
+
+  <article class="legal">
+    <h1 data-i18n="termsHeading">用户协议</h1>
+    <p class="updated" data-i18n="termsUpdated">生效日期：2026 年 12 月 1 日 · 开发者：常利兵</p>
+    <p class="lead" data-i18n="termsLead">下载、安装或使用“时分专注”，即表示你已阅读并同意本协议；如不同意，请停止使用。</p>
+
+    <h2 data-i18n="terms1Title">1. 服务内容</h2>
+    <p data-i18n="terms1Body">本应用是一款个人效率工具，提供待办管理、专注计时、数据统计、时间轴、分享海报和桌面小组件等功能。核心功能在本机运行。</p>
+
+    <h2 data-i18n="terms2Title">2. 使用许可</h2>
+    <p data-i18n="terms2Body">我们授予你个人的、非独占的、不可转让的、可撤销的许可，允许你在自己的设备上使用本应用。你不得反向工程、出租、转售或分发本应用，不得移除权利标识，也不得利用本应用从事违法行为。</p>
+
+    <h2 data-i18n="terms3Title">3. 你的数据与备份</h2>
+    <p data-i18n="terms3Body">你创建的内容保存在本机。设备丢失或损坏、系统重置、卸载应用或误删数据都可能导致数据无法找回，请定期导出备份。</p>
+
+    <h2 data-i18n="terms4Title">4. 知识产权</h2>
+    <p data-i18n="terms4Body">本应用及其界面、图标、文字与代码的知识产权归我们或权利人所有；你创建的内容的权利归你所有。</p>
+
+    <h2 data-i18n="terms5Title">5. 费用</h2>
+    <p data-i18n="terms5Body">本应用目前免费，不包含应用内购买。若未来调整，我们会提前说明，且不会在你不知情时扣费。</p>
+
+    <h2 data-i18n="terms6Title">6. 免责声明</h2>
+    <p data-i18n="terms6Body">本应用按“现状”提供。统计数据仅供个人参考，不构成医疗、心理或健康建议。系统后台限制、关机或省电策略可能影响计时与记录的准确性。</p>
+
+    <h2 data-i18n="terms7Title">7. 责任限制</h2>
+    <p data-i18n="terms7Body">在法律允许的最大范围内，对因使用或无法使用本应用造成的间接、附带或后果性损失（包括数据丢失），我们不承担责任；这不影响你依法享有的消费者权利。</p>
+
+    <h2 data-i18n="terms8Title">8. 协议变更与终止</h2>
+    <p data-i18n="terms8Body">我们可能修订本协议并更新生效日期，修订后继续使用即视为接受。你可随时卸载本应用以终止使用。</p>
+
+    <h2 data-i18n="terms9Title">9. Apple 相关条款</h2>
+    <p data-i18n="terms9Body">如果你通过 Apple App Store 获取本应用，本协议由你与我们订立，而非与 Apple 订立。Apple 对本应用及其内容不承担责任，也没有义务提供维护和支持。</p>
+
+    <h2 data-i18n="terms10Title">10. 联系我们</h2>
+    <p><span data-i18n="terms10Body">如有任何疑问，请联系：</span><a href="mailto:3214341986@qq.com">3214341986@qq.com</a></p>
+    <a class="back" href="./" data-keep-lang data-i18n="backHome">← 返回首页</a>
+  </article>
+
+  <script src="assets/i18n.js"></script>
+</body>
+</html>

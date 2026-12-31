@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>隐私与支持 — 时分专注</title>
+  <meta name="description" content="时分专注的隐私政策、常见问题、客服微信和联系方式。">
+  <link rel="icon" href="favicon.ico?v=1" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=1">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=1">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      var query = new URLSearchParams(location.search).get("lang");
+      var saved = null;
+      try { saved = localStorage.getItem("timefocus-lang"); } catch (err) {}
+      var lang = (query === "en" || query === "zh") ? query : (saved === "en" || saved === "zh") ? saved : ((navigator.language || "").toLowerCase().indexOf("en") === 0 ? "en" : "zh");
+      document.documentElement.lang = lang === "en" ? "en" : "zh-Hans";
+      document.documentElement.setAttribute("data-lang", lang);
+    })();
+  </script>
+</head>
+<body data-page="privacy">
+  <nav class="nav">
+    <a class="brand" href="./" data-keep-lang>
+      <img src="assets/app-icon.png" alt="">
+      <span data-i18n="brand">时分专注</span>
+    </a>
+    <div class="nav-links">
+      <a class="keep" href="./" data-keep-lang data-i18n="navHome">返回首页</a>
+      <button class="lang-toggle keep" id="lang-toggle" type="button">EN</button>
+    </div>
+  </nav>
+
+  <article class="legal">
+    <h1 data-i18n="privacyHeading">隐私与支持</h1>
+    <p class="updated" data-i18n="privacyUpdated">更新日期：2026 年 12 月 31 日 · 开发者：常利兵</p>
+    <p class="lead" data-i18n="privacyLead">时分专注是一款离线效率工具。待办和专注记录保存在你的手机里。同意隐私政策后，友盟统计会用于匿名的启动与页面访问统计。</p>
+
+    <h2 id="policy" data-i18n="policyTitle">隐私政策</h2>
+    <p data-i18n="policyOverview1">“时分专注”帮助你管理待办、开始专注，并回看每天的记录。</p>
+    <p data-i18n="policyOverview2">我们非常重视你的隐私。本政策说明本 App 如何处理你的信息。</p>
+
+    <h2 data-i18n="localDataTitle">待办内容保存在你的手机里</h2>
+    <p data-i18n="localData1">你创建的待办、待办集、专注记录、完成量和偏好设置，都保存在这部手机里。</p>
+    <p data-i18n="localData2">这些内容不会上传到我们的服务器。我们也不运营用来接收你待办数据的服务器。</p>
+
+    <h2 data-i18n="analyticsTitle">匿名使用统计</h2>
+    <p data-i18n="analytics1">首次启动时，应用会请你阅读并同意隐私政策与用户协议。同意前，不会初始化统计 SDK。</p>
+    <p data-i18n="analytics2">同意后，友盟统计 SDK 会收集匿名的启动次数和页面访问，用于改进产品体验。它不用于广告追踪，也不会读取你的待办标题或专注备注。</p>
+
+    <h2 data-i18n="networkTitle">网络</h2>
+    <p data-i18n="network1">待办、计时、统计和时间轴都可以离线使用。</p>
+    <p data-i18n="network2">统计 SDK 在你同意后可能联网上报匿名使用数据。打开 App Store、发送反馈邮件时，也会使用系统网络。</p>
+
+    <h2 data-i18n="permTitle">权限的用途</h2>
+    <p data-i18n="perm1">相册（仅添加）：仅当你保存分享海报时申请，应用不会读取你的相册。</p>
+    <p data-i18n="perm2">通知：仅当你开启倒计时结束或目标到期提醒，并同意系统弹窗后使用。通知在本机展示，不会发到我们的服务器。</p>
+    <p data-i18n="perm3">本应用不申请相机、麦克风、定位或通讯录权限。</p>
+
+    <h2 data-i18n="backupSectionTitle">备份与删除</h2>
+    <p data-i18n="backup1">你可以在「我的」中导出或导入 JSON 备份，也可以清除全部数据。</p>
+    <p data-i18n="backup2">删除本 App 会一并删除本机上的应用数据。请在删除前自行导出备份。</p>
+
+    <h2 data-i18n="choiceTitle">你的选择</h2>
+    <p data-i18n="choice1">你可以随时在应用内修改或删除待办与记录。若不同意统计，可以停止使用并卸载应用。</p>
+    <p data-i18n="choice2">如果对本政策有任何疑问，请通过下方联系方式与开发者联系。</p>
+
+    <h2 data-i18n="faqTitle">常见问题</h2>
+    <p data-i18n="faq1">一定要联网吗？待办、计时、统计和时间轴都可离线使用。</p>
+    <p data-i18n="faq2">如何开始一次专注？在待办页点快速专注，或打开一条待办进入计时页，再点开始。少于 10 秒的专注不会被记录。</p>
+    <p data-i18n="faq3">换手机怎么办？先在「我的 → 导出数据」生成备份，再到新设备用「导入数据」恢复。</p>
+    <p data-i18n="faq4">为什么会请求通知权限？用于倒计时结束或目标到期当天的本机提醒。你可以随时在应用或系统设置中关闭。</p>
+    <p data-i18n="faq5">如何添加桌面小组件？长按主屏幕空白处，点左上角“＋”，搜索“时分专注”后添加。</p>
+
+    <h2 data-i18n="contactTitle">联系我们</h2>
+    <p data-i18n="contactBody">使用中遇到问题，欢迎通过微信或邮件联系。请尽量说明手机型号、系统版本和具体操作步骤。</p>
+    <p data-i18n="contactName">开发者：常利兵</p>
+    <p data-i18n="contactWechat">微信：dxmcpjl</p>
+    <p><span data-i18n="contactEmailLabel">邮箱：</span><a href="mailto:3214341986@qq.com">3214341986@qq.com</a></p>
+    <p><a href="terms.html" data-keep-lang data-i18n="termsLink">查看用户协议</a></p>
+    <a class="back" href="./" data-keep-lang data-i18n="backHome">← 返回首页</a>
+  </article>
+
+  <script src="assets/i18n.js"></script>
+</body>
+</html>
