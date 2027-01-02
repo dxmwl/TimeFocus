@@ -592,3 +592,7 @@ article.legal .back {
 }
 
 article.legal .back:hover { text-decoration: underline; }
+
+html[data-lang="en"] .lang-block[data-only="zh"],
+html:not([data-lang="en"]) .lang-block[data-only="en"] { display: none; }
+article.legal [id] { scroll-margin-top: 72px; }
