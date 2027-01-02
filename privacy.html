@@ -9,7 +9,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon.png?v=1">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=1">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=1">
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=2">
   <script src="assets/images.js"></script>
   <script src="assets/boot-images.js"></script>
   <script>
@@ -37,39 +37,157 @@
 
   <article class="legal">
     <h1 data-i18n="privacyHeading">隐私与支持</h1>
-    <p class="updated" data-i18n="privacyUpdated">更新日期：2026 年 12 月 31 日 · 开发者：常利兵</p>
-    <p class="lead" data-i18n="privacyLead">时分专注是一款离线效率工具。待办和专注记录保存在你的手机里。同意隐私政策后，友盟统计会用于匿名的启动与页面访问统计。</p>
+    <p class="updated" data-i18n="privacyUpdated">更新日期：2027 年 1 月 2 日 · 开发者：常利兵</p>
+    <p class="lead" data-i18n="privacyLead">时分专注以本地存储为主。你的数据默认保存在自己的设备上，只有在你主动使用 iCloud 备份时才会存入你自己的 iCloud。同意隐私政策后，友盟统计会用于匿名的启动与页面访问统计。</p>
 
-    <h2 id="policy" data-i18n="policyTitle">隐私政策</h2>
-    <p data-i18n="policyOverview1">“时分专注”帮助你管理待办、开始专注，并回看每天的记录。</p>
-    <p data-i18n="policyOverview2">我们非常重视你的隐私。本政策说明本 App 如何处理你的信息。</p>
+    <section id="policy" aria-label="隐私政策 / Privacy Policy">
+      <div class="lang-block" data-only="zh">
+        <h2>1. 概述</h2>
+        <p>常利兵（以下称“我们”）非常重视你的隐私。本政策说明“时分专注”应用（以下称“本应用”）如何处理与你有关的信息。请在使用前仔细阅读。</p>
+        <ul>
+          <li>本应用<strong>不需要注册或登录账号</strong>。</li>
+          <li>我们<strong>不运营服务器来接收你的待办和专注数据</strong>，核心功能在没有网络的情况下即可使用。</li>
+          <li>本应用<strong>不包含</strong>广告。使用统计仅通过下文说明的友盟统计 SDK 进行。</li>
+          <li>我们<strong>不会</strong>进行跨应用跟踪，不收集广告标识符（IDFA），也不会向第三方出售你的数据。</li>
+        </ul>
 
-    <h2 data-i18n="localDataTitle">待办内容保存在你的手机里</h2>
-    <p data-i18n="localData1">你创建的待办、待办集、专注记录、完成量和偏好设置，都保存在这部手机里。</p>
-    <p data-i18n="localData2">这些内容不会上传到我们的服务器。我们也不运营用来接收你待办数据的服务器。</p>
+        <h2>2. 保存在你设备上的数据</h2>
+        <p>为了提供功能，本应用会在你的设备本地保存你主动创建的内容，包括：</p>
+        <ul>
+          <li><strong>待办与待办集：</strong>标题、类型（番茄钟/习惯/目标）、图标、颜色、标签、周期、目标量、截止日期、计时设置等；</li>
+          <li><strong>专注与完成记录：</strong>专注时长、开始与结束时间、你填写的完成量、单位和备注；</li>
+          <li><strong>未完成的专注会话快照：</strong>用于应用被中断后的“恢复专注”；</li>
+          <li><strong>偏好设置：</strong>主题、语言、计时页的屏幕常亮、提示音与本地通知开关、待办的手动排序等。</li>
+        </ul>
+        <p>这些数据默认存储于本机应用沙盒中，我们无法访问。</p>
 
-    <h2 data-i18n="analyticsTitle">匿名使用统计</h2>
-    <p data-i18n="analytics1">首次启动时，应用会请你阅读并同意隐私政策与用户协议。同意前，不会初始化统计 SDK。</p>
-    <p data-i18n="analytics2">同意后，友盟统计 SDK 会收集匿名的启动次数和页面访问，用于改进产品体验。它不用于广告追踪，也不会读取你的待办标题或专注备注。</p>
+        <h2>3. 第三方 SDK：友盟统计</h2>
+        <ul>
+          <li>首次启动时，应用会请你阅读并同意隐私政策与用户协议。同意前，不会初始化统计 SDK。</li>
+          <li>同意后，友盟统计 SDK 会收集匿名的启动次数和页面访问，用于改进产品体验。它不用于广告追踪，也不会读取你的待办标题或专注备注。</li>
+          <li>统计 SDK 在你同意后可能联网上报匿名使用数据。友盟的处理方式见<a href="https://www.umeng.com/page/policy">友盟隐私政策</a>。</li>
+        </ul>
 
-    <h2 data-i18n="networkTitle">网络</h2>
-    <p data-i18n="network1">待办、计时、统计和时间轴都可以离线使用。</p>
-    <p data-i18n="network2">统计 SDK 在你同意后可能联网上报匿名使用数据。打开 App Store、发送反馈邮件时，也会使用系统网络。</p>
+        <h2>4. 会员订阅与支付</h2>
+        <p>会员订阅的购买、续费和退款由 Apple App Store 处理。我们不收集你的支付账号或付款信息。本应用仅通过 App Store 确认订阅状态，用于解锁会员功能。</p>
 
-    <h2 data-i18n="permTitle">权限的用途</h2>
-    <p data-i18n="perm1">相册（仅添加）：仅当你保存分享海报时申请，应用不会读取你的相册。</p>
-    <p data-i18n="perm2">通知：仅当你开启倒计时结束或目标到期提醒，并同意系统弹窗后使用。通知在本机展示，不会发到我们的服务器。</p>
-    <p data-i18n="perm3">本应用不申请相机、麦克风、定位或通讯录权限。</p>
+        <h2>5. iCloud 备份</h2>
+        <ul>
+          <li>在 iOS 上，当你手动备份或开启每日自动备份后，待办、待办集、专注与完成记录、自定义标签和应用设置会存入你自己 Apple 账户下的 iCloud 私有空间。</li>
+          <li>备份占用你的 iCloud 容量，我们无法访问。云端最多保留最近 5 份。</li>
+          <li>你可以在“我的 → iCloud 备份”中删除备份。“清除所有数据”和卸载应用不会删除云端备份。</li>
+        </ul>
 
-    <h2 data-i18n="backupSectionTitle">备份与删除</h2>
-    <p data-i18n="backup1">你可以在「我的」中导出或导入 JSON 备份，也可以清除全部数据。</p>
-    <p data-i18n="backup2">删除本 App 会一并删除本机上的应用数据。请在删除前自行导出备份。</p>
+        <h2>6. 设备权限</h2>
+        <ul>
+          <li><strong>相册（仅添加）/ 存储：</strong>仅当你点击“保存海报”时，用于将分享海报图片保存到相册。我们不会读取你的相册内容。Android 10 及以下系统可能会请求存储写入权限，仅用于同一目的。</li>
+          <li><strong>通知：</strong>仅当你开启“结束后本地通知”或目标到期提醒相关开关，并同意系统权限弹窗后，才会用于在本机推送倒计时结束提醒与目标截止日期提醒。通知内容在设备本地调度与展示，不会发送到我们的服务器，也不会用于营销推送。</li>
+          <li>本应用<strong>不</strong>申请相机、麦克风、定位、通讯录、蓝牙等权限。</li>
+        </ul>
 
-    <h2 data-i18n="choiceTitle">你的选择</h2>
-    <p data-i18n="choice1">你可以随时在应用内修改或删除待办与记录。若不同意统计，可以停止使用并卸载应用。</p>
-    <p data-i18n="choice2">如果对本政策有任何疑问，请通过下方联系方式与开发者联系。</p>
+        <h2>7. 桌面小组件</h2>
+        <p>如果你添加了桌面小组件，本应用会把今日专注时长、完成次数、待办标题等摘要写入设备上的共享存储（iOS 使用 App Group，Android 使用应用私有存储），仅供小组件在本机显示，不会离开你的设备。</p>
 
-    <h2 data-i18n="faqTitle">常见问题</h2>
+        <h2>8. 分享、导出与网络</h2>
+        <ul>
+          <li>当你主动分享统计海报或打卡海报时，内容会通过系统分享面板交给你选择的应用，由该应用按其自身隐私政策处理。</li>
+          <li>当你使用“导出数据”时，应用会在本机生成一个 JSON 备份文件，并通过系统分享面板交给你选择的位置或应用。我们不会接收该文件。</li>
+          <li>当你使用“导入数据”时，应用仅在本机读取你选择的备份文件并写入应用沙盒，不会上传该文件。</li>
+          <li>当你点击“意见反馈”或“联系我们”时，会打开你设备上的邮件应用；邮件内容及你的邮箱地址仅在你发送后由我们接收，用于回复你的问题。</li>
+          <li>待办、计时、统计和时间轴都可以离线使用。统计上报、iCloud 备份、会员购买、打开 App Store 或本网页、发送反馈邮件时会使用网络。</li>
+        </ul>
+
+        <h2>9. 数据保存与删除</h2>
+        <ul>
+          <li>数据会一直保存在你的设备上，直到你删除它们。</li>
+          <li>你可以在应用内“我的 → 清除所有数据”删除全部待办、待办集及专注/完成记录；卸载应用也会删除应用沙盒内的数据。请在删除前自行导出备份。</li>
+          <li>如果你启用了系统级备份（如 iCloud 备份、Google 备份或设备迁移），应用数据可能随系统备份保存在 Apple 或 Google 的服务中，这由你的设备设置和对应平台政策决定。</li>
+        </ul>
+
+        <h2>10. 你的权利</h2>
+        <p>你可以随时在应用内查看、修改、导出和删除你的待办与记录。如你所在地区的法律赋予你访问、更正、删除或携带个人信息等权利，你可以直接通过上述应用内功能行使，也可以通过下方联系方式联系我们。若不同意统计，可以停止使用并卸载应用。</p>
+
+        <h2>11. 未成年人</h2>
+        <p>本应用不针对 13 周岁以下儿童（或你所在地区法律规定的更高年龄）设计，我们也不会有意收集未成年人的个人信息。如果监护人认为未成年人在本应用中提供了个人信息，请联系我们，我们将协助处理。</p>
+
+        <h2>12. 政策的变更</h2>
+        <p>若本应用功能发生变化（例如新增会离开本机的数据处理方式），我们会先更新本政策并修改“更新日期”，重大变更会在应用内或应用商店说明中提示。</p>
+      </div>
+      <div class="lang-block" data-only="en">
+        <h2>1. Overview</h2>
+        <p>Chang Libing (“we”) takes your privacy seriously. This policy explains how the Time Focus app (the “app”) handles information about you. Please read it before using the app.</p>
+        <ul>
+          <li>The app <strong>does not require an account or sign-in</strong>.</li>
+          <li>We <strong>do not run servers that receive your todos or focus data</strong>. Core features work offline.</li>
+          <li>The app contains <strong>no ads</strong>. Usage statistics are collected only through the Umeng Analytics SDK described below.</li>
+          <li>We <strong>do not</strong> track you across apps, collect the advertising identifier (IDFA), or sell your data to third parties.</li>
+        </ul>
+
+        <h2>2. Data stored on your device</h2>
+        <p>To provide its features, the app stores content you create on your device, including:</p>
+        <ul>
+          <li><strong>Todos and collections:</strong> titles, types (Pomodoro, habit, goal), icons, colors, tags, schedules, targets, deadlines, and timer settings;</li>
+          <li><strong>Focus and completion records:</strong> duration, start and end times, and the amounts, units, and notes you enter;</li>
+          <li><strong>Unfinished session snapshot:</strong> used to resume a focus session after an interruption;</li>
+          <li><strong>Preferences:</strong> theme, language, keep-screen-awake, sound and local notification settings, manual ordering, and similar options.</li>
+        </ul>
+        <p>By default this data stays in the app sandbox on your device, where we cannot access it.</p>
+
+        <h2>3. Third-party SDK: Umeng Analytics</h2>
+        <ul>
+          <li>On first launch, the app asks you to read and accept the privacy policy and terms. The analytics SDK is not started before you agree.</li>
+          <li>After you agree, the Umeng Analytics SDK collects anonymous launch counts and page visits to improve the product. It is not used for ad tracking and does not read todo titles or focus notes.</li>
+          <li>After you agree, the SDK may use the network to send anonymous usage data. See the <a href="https://www.umeng.com/page/policy">Umeng privacy policy</a> for how Umeng handles data.</li>
+        </ul>
+
+        <h2>4. Membership and payments</h2>
+        <p>Purchases, renewals, and refunds for membership are processed by the Apple App Store. We do not collect your payment account or payment details. The app only checks your subscription status with the App Store to unlock member features.</p>
+
+        <h2>5. iCloud Backup</h2>
+        <ul>
+          <li>On iOS, when you back up manually or turn on daily automatic backup, your todos, collections, focus and completion records, custom tags, and app settings are saved to the private iCloud storage of your own Apple Account.</li>
+          <li>Backups use your iCloud storage and we cannot access them. Up to the 5 most recent backups are kept.</li>
+          <li>You can delete backups in “Me → iCloud Backup”. “Clear all data” and uninstalling the app do not delete cloud backups.</li>
+        </ul>
+
+        <h2>6. Device permissions</h2>
+        <ul>
+          <li><strong>Photos (add only) / storage:</strong> used only when you tap “Save poster”, to save the poster image to your library. We do not read your library. Android 10 and earlier may request storage write permission for the same purpose.</li>
+          <li><strong>Notifications:</strong> used only after you turn on end-of-session or goal deadline reminders and approve the system prompt. Notifications are scheduled and shown on your device. They are never sent to our servers or used for marketing.</li>
+          <li>The app does <strong>not</strong> request camera, microphone, location, contacts, or Bluetooth permissions.</li>
+        </ul>
+
+        <h2>7. Home Screen widgets</h2>
+        <p>If you add a widget, the app writes a summary such as today’s focus time, completion count, and todo titles to shared storage on your device (an App Group on iOS, private app storage on Android). It is used only to display the widget and does not leave your device.</p>
+
+        <h2>8. Sharing, export, and network use</h2>
+        <ul>
+          <li>When you share a poster, the system share sheet passes it to the app you choose, which handles it under its own privacy policy.</li>
+          <li>“Export data” creates a JSON backup on your device and passes it through the share sheet to the location or app you choose. We do not receive the file.</li>
+          <li>“Import data” reads only the backup file you select, on your device, and writes it to the app sandbox without uploading it.</li>
+          <li>“Feedback” or “Contact us” opens your mail app. We receive your message and email address only if you send it, and use them to reply.</li>
+          <li>Todos, timing, stats, and the timeline work offline. Analytics, iCloud Backup, purchases, opening the App Store or this page, and sending feedback use the network.</li>
+        </ul>
+
+        <h2>9. Retention and deletion</h2>
+        <ul>
+          <li>Data stays on your device until you delete it.</li>
+          <li>“Me → Clear all data” deletes all todos, collections, and records. Uninstalling the app also removes data in the app sandbox. Export a backup first if you need one.</li>
+          <li>If you use system backups (such as iCloud device backup, Google backup, or device transfer), app data may be stored by Apple or Google under your device settings and that platform’s policies.</li>
+        </ul>
+
+        <h2>10. Your rights</h2>
+        <p>You can view, edit, export, and delete your todos and records in the app at any time. If local law gives you rights to access, correct, delete, or port personal information, you can use these in-app features or contact us below. If you do not want analytics, stop using the app and uninstall it.</p>
+
+        <h2>11. Children</h2>
+        <p>The app is not designed for children under 13 (or a higher age set by local law), and we do not knowingly collect personal information from minors. If a guardian believes a minor has provided personal information, please contact us and we will help.</p>
+
+        <h2>12. Changes to this policy</h2>
+        <p>If features change (for example, new processing that sends data off your device), we will update this policy and its date first. Significant changes will be announced in the app or in the store listing.</p>
+      </div>
+    </section>
+
+    <h2 id="faq" data-i18n="faqTitle">常见问题</h2>
     <p data-i18n="faq1">一定要联网吗？待办、计时、统计和时间轴都可离线使用。</p>
     <p data-i18n="faq2">如何开始一次专注？在待办页点快速专注，或打开一条待办进入计时页，再点开始。少于 10 秒的专注不会被记录。</p>
     <p data-i18n="faq3">换手机怎么办？先在「我的 → 导出数据」生成备份，再到新设备用「导入数据」恢复。</p>
@@ -85,6 +203,6 @@
     <a class="back" href="./" data-keep-lang data-i18n="backHome">← 返回首页</a>
   </article>
 
-  <script src="assets/i18n.js"></script>
+  <script src="assets/i18n.js?v=2"></script>
 </body>
 </html>
